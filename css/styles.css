@@ -1,0 +1,11 @@
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 100px auto;
+}
+.yellow{
+    background-color: yellow;
+}
+.red{
+    background-color: red;
+}
